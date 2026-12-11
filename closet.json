@@ -1,0 +1,38 @@
+{
+    "name": "closet",
+    "prompt": "Is this a closet?  Answer with yes or no.",
+    "repeat": true,
+    "speech": "Walk to the closet.",
+    "answer": "yes",
+    "output": "You are in a closet.",
+    "items":[
+        {
+            "name": "closet_shelf",
+            "prompt": "Is there a shelf in the closet?  Answer with yes or no.",
+            "repeat": true,
+            "speech": "Aim the phone in the closet after opening its door.",
+            "answer": "yes",
+            "output": "",
+            "items":[
+                {
+                    "name": "closet_shelf_height",
+                    "prompt": "AR_height",
+                    "repeat": false,
+                    "speech": "Aim the phone so the floor and closet shelf are visible.",
+                    "answer": "yes",
+                    "output": "AR",
+                    "sam_query1": "floor",
+                    "sam_query2": "shelf"
+                }
+            ]   
+        },
+        {
+            "name": "closet_stuff",
+            "prompt": "Are there objects on the floor of the closet?  Answer with yes or no.",
+            "repeat": true,
+            "speech": "Aim the phone in the closet after opening its door.",
+            "answer": "yes",
+            "output": "It is best to keep items off of the floor of a closet"
+        }
+    ]
+}

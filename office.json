@@ -1,0 +1,38 @@
+{
+    "name": "living_room",
+    "prompt": "Is this a living room?  Answer with yes or no.",
+    "repeat": true,
+    "speech": "Walk to the living room",
+    "answer": "yes",
+    "output": "",
+    "items": [
+        {
+            "name": "living_room_couch",
+            "prompt": "Is there a couch? Answer with yes or no",
+            "repeat": true,
+            "speech": "Aim the phone towards any couch.",
+            "answer": "yes",
+            "output": "",
+            "items":[
+                {
+                    "name": "living_room_couch_height",
+                    "prompt": "AR_height_high",
+                    "repeat": true,
+                    "speech": "Aim the phone so the floor and couch is visible.",
+                    "answer": "yes",
+                    "output": "AR",
+                    "sam_query1": "floor",
+                    "sam_query2": "couch cushion"
+                }
+            ]
+        },
+        {
+            "name": "living_room_cords",
+            "prompt": "Are there cords on the floor?  Answer with yes or no.",
+            "repeat": true,
+            "speech": "Aim the phone towards the floor.",
+            "answer": "yes",
+            "output": "There are cords present, these can be a tripping hazard."
+        }
+    ]
+}
