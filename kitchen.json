@@ -2,26 +2,29 @@
     "name": "kitchen",
     "prompt": "Is this a kitchen?  Answer with yes or no.",
     "repeat": true,
-    "speech": "Walk to the kitchen.",
+    "speech": "I see you are in a kitchen. Move the phone around the kitchen and I will take some measurements.",
+    "helper": "Walk to the kitchen.",
     "answer": "yes",
-    "output": "You are in a kitchen.",
+    "output": "",
     "items":[
         {
             "name": "kitchen_table_chairs",
             "prompt": "Is there a table with chairs?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any table with chairs.",
+            "speech": "I see you have a table with chairs.",
+            "helper": "Aim the phone towards any table with chairs.",
             "answer": "yes",
-            "output": "There is a table with chairs present.",
+            "output": "",
             "isChecked": true,
+            "checkListString": "Table with chairs",
             "items":[
                 {
                     "name": "kitchen_table_chairs_armrests",
                     "prompt": "Do the chairs have armrests?  Answer with yes or no.",
                     "repeat": false,
-                    "speech": "",
+                    "speech": "It is helpful for chairs to have arm rests at tables, to aid in getting up from them.",
                     "answer": "no",
-                    "output": "It is helpful for chairs to have arm rests at tables, to aid in getting up from them."
+                    "output": ""
                 }
             ]
         },
@@ -29,17 +32,20 @@
             "name": "kitchen_dishwasher",
             "prompt": "Is there a dishwasher?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any dishwasher.",
+            "speech": "I see you have a dishwasher.",
+            "helper": "Aim the phone towards any dishwasher.",
             "answer": "yes",
-            "output": "There is a dishwasher present.",
+            "output": "",
             "isChecked": true,
+            "checkListString": "Dishwasher",
             "items":[
                 {
                     "name": "kitchen_dishwasher_pos",
                     "prompt": "AR_position",
                     "repeat": true,
-                    "speech": "Aim the phone towards the dishwasher.",
-                    "output": "AR",
+                    "speech": "Ensure that you can reach to the back of your dishwasher.",
+                    "helper": "Aim the phone towards the dishwasher.",
+                    "output": "",
                     "sam_query1": "dishwasher"
                 }
             ]
@@ -48,33 +54,22 @@
             "name": "kitchen_cupboards",
             "prompt": "Are there cupboards present?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any cupboards.",
+            "speech": "I see you have some cupboards, let me measure their height.",
+            "helper": "Aim the phone towards any cupboards.",
             "answer": "yes",
-            "output": "There are cupboards present.",
+            "output": "",
             "isChecked": true,
+            "checkListString": "Cupboards",
             "items":[
                 {
                     "name": "kitchen_cupboards_height",
                     "prompt": "AR_height_low",
                     "repeat": true,
-                    "speech": "Aim the phone so the floor and cupboards are visible.",
-                    "output": "AR",
+                    "speech": "It is better to put heavy objects in lower to reach spaces.",
+                    "helper": "Aim the phone so the floor and cupboards are visible.",
+                    "output": "",
                     "sam_query1": "floor",
                     "sam_query2": "upper cupboard"
-                },
-                {
-                    "name": "kitchen_cupboards_open",
-                    "prompt": "",
-                    "speech": "Open up any upper cupboards so contents inside are visible.",
-                    "output": ""
-                },
-                {
-                    "name": "kitchen_cupboards_heavy",
-                    "prompt": "Are there heavy items in the cupboard? Answer with yes or no.",
-                    "repeat": true,
-                    "speech": "Aim the phone towards the inside of open cupboards.",
-                    "answer": "yes",
-                    "output": "It is better to put heavy objects in lower to reach spaces."
                 }
             ]
         },
@@ -82,16 +77,21 @@
             "name": "kitchen_fridge",
             "prompt": "Is there a fridge?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any fridge.",
+            "speech": "I see you have a refridgerator.",
+            "helper": "Aim the phone towards any fridge.",
             "answer": "yes",
-            "output": "There is a fridge present.",
+            "output": "",
             "isChecked": true,
+            "checkListString": "Refridgerator",
             "items": [
                 {
-                    "name": "kitchen_fridge",
-                    "prompt": "",
+                    "name": "kitchen_fridge_pos",
+                    "prompt": "AR_position",
+                    "repeat": true,
                     "speech": "Ensure that you can reach to the back of your refridgerator and freezer.",
-                    "output": "Ensure that you can reach to the back of your refridgerator and freezer."
+                    "helper": "Aim the phone towards the fridge.",
+                    "output": "",
+                    "sam_query1": "fridge"
                 }
             ]
         },
@@ -99,10 +99,24 @@
             "name": "kitchen_counters",
             "prompt": "Are there counters?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any counters.",
+            "speech": "I see some counters, let me measure their height.",
+            "helper": "Aim the phone towards any counters.",
             "answer": "yes",
-            "output": "There are counters present.",
-            "isChecked": true
+            "output": "",
+            "isChecked": true,
+            "checkListString": "Counters",
+            "items": [
+                {
+                    "name": "kitchen_counters_height",
+                    "prompt": "AR_height",
+                    "repeat": true,
+                    "speech": "It is important to have sufficient space on your counter for food preparation.",
+                    "helper": "Aim the phone so the floor and counters are visible.",
+                    "output": "",
+                    "sam_query1": "floor",
+                    "sam_query2": "counter"
+                }
+            ]
         }
     ]
 }

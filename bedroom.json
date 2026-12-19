@@ -2,7 +2,8 @@
     "name": "bedroom",
     "prompt": "Is this a bedroom?  Answer with yes or no.",
     "repeat": true,
-    "speech": "Walk to the bedroom",
+    "speech": "I see you are in a bedroom. Move the phone around and I will take some measurements.",
+    "helper": "Walk to the bedroom",
     "answer": "yes",
     "output": "",
     "items": [
@@ -10,36 +11,46 @@
             "name": "bedroom_bed",
             "prompt": "Is this a bed?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards the bed",
+            "speech": "I see a bed there, let me measure its height.",
+            "helper": "Aim the phone towards the bed",
             "answer": "yes",
             "output": "",
+            "isChecked": true,
+            "checkListString": "Bed",
             "items": [
                 {
                     "name": "bedroom_bed_height",
                     "prompt": "AR_height_high",
                     "repeat": true,
-                    "speech": "Aim the phone so the floor and bed are visible.",
-                    "output": "AR",
+                    "speech": "It is important for your bed to be at a height where you can easily get up from and lay down on it.",
+                    "helper": "Aim the phone so the floor and bed are visible.",
+                    "output": "",
                     "sam_query1": "floor",
                     "sam_query2": "bed cover"
+                },
+                {
+                    "name": "bedroom_phone",
+                    "prompt": "Can a phone exist within reach of the bed?  Answer with yes or no.",
+                    "repeat": true,
+                    "speech": "There should be a spot to keep a phone near your bed.",
+                    "helper": "Aim the phone towards the bed and any nightstand.",
+                    "answer": "no",
+                    "output": "",
+                    "isChecked": true,
+                    "checkListString": "Bed phone"
+                },
+                {
+                    "name": "bedroom_flashlight",
+                    "prompt": "Is there a flashlight near the bed?  Answer with yes or no.",
+                    "repeat": true,
+                    "speech": "It is helpful to keep a flashlight near your bed at night in case you have to get up.",
+                    "helper": "Aim the phone towards the bed and any nightstand.",
+                    "answer": "no",
+                    "output": "",
+                    "isChecked": true,
+                    "checkListString": "Bed flashlight"
                 }
             ]
-        },
-        {
-            "name": "bedroom_phone",
-            "prompt": "Can a phone exist within reach of the bed?  Answer with yes or no.",
-            "repeat": true,
-            "speech": "Aim the phone towards the bed and any nightstand.",
-            "answer": "yes",
-            "output": "There should be a spot to keep a phone near your bed."
-        },
-        {
-            "name": "bedroom_flashlight",
-            "prompt": "Is there a flashlight near the bed?  Answer with yes or no.",
-            "repeat": true,
-            "speech": "Aim the phone towards the bed and any nightstand.",
-            "answer": "yes",
-            "output": "It is helpful to keep a flashlight near your bed at night in case you have to get up."
         }
     ]
 }

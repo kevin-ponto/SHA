@@ -2,25 +2,28 @@
     "name": "living_room",
     "prompt": "Is this a living room?  Answer with yes or no.",
     "repeat": true,
-    "speech": "Walk to the living room",
+    "speech": "I see you are in a living room. Move the phone around and I will take some measurements.",
+    "helper": "Walk to the living room",
     "answer": "yes",
-    "output": "",
     "items": [
         {
             "name": "living_room_couch",
             "prompt": "Is there a couch? Answer with yes or no",
             "repeat": true,
-            "speech": "Aim the phone towards any couch.",
-            "answer": "yes",
+            "speech": "There is a couch present, make sure that you can easily sit down and stand up from the couch.",
+            "helper": "Aim the phone towards any couch.",
             "output": "",
+            "answer": "yes",
+            "isChecked": true,
+            "checkListString": "Couch",
             "items":[
                 {
                     "name": "living_room_couch_height",
                     "prompt": "AR_height_high",
                     "repeat": true,
-                    "speech": "Aim the phone so the floor and couch is visible.",
-                    "answer": "yes",
-                    "output": "AR",
+                    "speech": "It is important to be able to easily sit down and get up from your couch.",
+                    "helper": "Aim the phone so the floor and couch is visible.",
+                    "output": "",
                     "sam_query1": "floor",
                     "sam_query2": "couch cushion"
                 }
@@ -30,9 +33,12 @@
             "name": "living_room_cords",
             "prompt": "Are there cords on the floor?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards the floor.",
+            "speech": "When looking for cords on the floor, I noticed some these can be a tripping hazard.",
+            "helper": "Aim the phone towards the floor near any cords.",
             "answer": "yes",
-            "output": "There are cords present, these can be a tripping hazard."
+            "output": "",
+            "isChecked": true,
+            "checkListString": "Cords"
         }
     ]
 }

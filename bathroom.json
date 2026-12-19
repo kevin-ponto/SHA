@@ -2,7 +2,8 @@
     "name": "bathroom",
     "prompt": "Is this a bathroom?  Answer with yes or no.",
     "repeat": true,
-    "speech": "Walk to the batroom",
+    "speech": "I see you are in a bathroom. Move the phone around and I will take some measurements.",
+    "helper": "Walk to the bathroom",
     "answer": "yes",
     "output": "",
     "items": [
@@ -10,17 +11,22 @@
             "name": "bathroom_vanity",
             "prompt": "Is there a vanity in the bathroom?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any vanity in the bathroom.",
+            "speech": "I see there is a vanity in the bathroom.",
+            "helper": "Aim the phone towards any vanity in the bathroom.",
             "answer": "yes",
             "output": "",
+            "isChecked": true,
+            "checkListString": "Vanity",
             "items":[
                 {
                     "name": "bathroom_vanity_light",
                     "prompt": "Is there sufficient light near the vanity?  Answer with yes or no.",
                     "repeat": true,
-                    "speech": "Aim the phone towards the vanity",
+                    "speech": "It is necessary to have sufficient light near your bathroom vanity",
+                    "helper": "Aim the phone towards the vanity",
                     "answer": "yes",
-                    "output": "It is necessary to have sufficient light near your bathroom vanity"
+                    "isChecked": true,
+                    "checkListString": "Vanity light"
                 }
             ]
         },
@@ -28,25 +34,31 @@
             "name": "bathroom_sink",
             "prompt": "Is there space under the sink?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards the area under the sink.",
+            "speech": "I see a sink, it is important to have sufficient space under the sink.",
+            "helper": "Aim the phone towards the area under the sink.",
             "answer": "yes",
-            "output": "It is important to have sufficient space under the sink."
+            "output": "",
+            "isChecked": true,
+            "checkListString": "Sink space"
         },
         {
             "name": "bathroom_drawers",
             "prompt": "Are there drawers in the bathroom?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any drawers near the sink.",
+            "speech": "I see drawers in the bathroom. Let me measure their height.",
+            "helper": "Aim the phone towards any drawers near the sink.",
             "answer": "yes",
-            "output": "",
+            "isChecked": true,
+            "checkListString": "Drawers",
             "items":[
                 {
                     "name": "bathroom_drawers_height",
                     "prompt": "AR_height",
                     "repeat": true,
-                    "speech": "Aim the phone so the drawers and floor are in view",
+                    "speech": "It is important to be able to reach them easily.",
+                    "helper": "Aim the phone so the drawers and floor are in view",
                     "answer": "yes",
-                    "output": "AR",
+                    "output": "",
                     "sam_query1": "floor",
                     "sam_query2": "drawers"
                 }
@@ -56,33 +68,41 @@
             "name": "bathroom_shower",
             "prompt": "Is there a shower in the bathroom?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards the any shower in the bathroom.",
+            "speech": "I see there is a shower.",
+            "helper": "Aim the phone towards the any shower in the bathroom.",
             "answer": "yes",
-            "output": "",
+            "isChecked": true,
+            "checkListString": "Shower",
             "items":[
                 {
                     "name": "bathroom_shower_soap",
                     "prompt": "Is there a place for soap in the shower?  Answer with yes or no.",
                     "repeat": true,
-                    "speech": "Aim the phone towards the any shower in the bathroom.",
-                    "answer": "yes",
-                    "output": "It is important to have a dedicated space for soap in the shower."
+                    "speech": "It is important to have a dedicated space for soap in the shower.",
+                    "helper": "Aim the phone towards the any shower in the bathroom.",
+                    "answer": "no",
+                    "isChecked": true,
+                    "checkListString": "Shower soap"
                 },
                 {
                     "name": "bathroom_towel_rack",
                     "prompt": "Is there a towel rack near the shower?  Answer with yes or no.",
                     "repeat": true,
-                    "speech": "Aim the phone towards the any towel holder in the bathroom.",
-                    "answer": "yes",
-                    "output": "It is important to have a towel rack near the shower."
+                    "speech": "It is important to have a towel rack near the shower.",
+                    "helper": "Aim the phone towards the any towel holder in the bathroom.",
+                    "answer": "no",
+                    "isChecked": true,
+                    "checkListString": "Towel rack"
                 },
                 {
                     "name": "bathroom_shower_mat",
                     "prompt": "Is there a non-skid shower mat on the floor outside of the shower?  Answer with yes or no.",
                     "repeat": true,
-                    "speech": "Aim the phone towards the floor outside of the shower.",
+                    "speech": "It is important to have a mat outside of the shower.",
+                    "helper": "Aim the phone towards the floor outside of the shower.",
                     "answer": "yes",
-                    "output": "It is important to have a mat outside of the shower."
+                    "isChecked": true,
+                    "checkListString": "Shower mat"
                 }
             ]
         },
@@ -90,30 +110,39 @@
             "name": "bathroom_floor",
             "prompt": "Is there water on the floor?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Aim the phone towards any wet spots on the floor.",
+            "speech": "It is important to keep the bathroom floor dry to prevent slipping hazards.",
+            "helper": "Aim the phone towards any wet spots on the floor.",
             "answer": "yes",
-            "output": "It is important to keep the bathroom floor dry to prevent slipping hazards."
+            "isChecked": true,
+            "checkListString": "Dry Floor"
         },
         {
             "name": "bathroom_toilet",
-            "prompt": "",
-            "speech": "Lift the top toilet seat up",
+            "prompt": "Is there a toilet?  Answer with yes or no.",
+            "repeat": true,
+            "speech": "I see a toilet, please lift the top toilet seat up",
+            "helper": "Aim the phone towards the toilet.",
+            "answer": "yes",
+            "output": "",
+            "isChecked": true,
+            "checkListString": "Toilet",
             "items":[
                 {
                     "name": "bathroom_toilet_seat",
                     "prompt": "Is the toilet seat up?  Answer with yes or no.",
                     "repeat": true,
-                    "speech": "Aim the phone towards the toilet.",
+                    "speech": "The toilet seat needs to be up before measuring its height",
+                    "helper": "Lift up the toilet seat.",
                     "answer": "yes",
-                    "output": "The toilet seat needs to be up before measuring its height",
+                    "output": "",
                     "items":[
                         {
                             "name": "bathroom_toilet_height",
-                            "prompt": "AR_height_low",
-                            "repeat": false,
-                            "speech": "Aim the phone so the toilet and floor are in view",
-                            "answer": "yes",
-                            "output": "AR",
+                            "prompt": "AR_height",
+                            "repeat": true,
+                            "speech": "It is important for the toilet seat to be at a sufficient height.",
+                            "helper": "Aim the phone so the toilet and floor are in view",
+                            "output": "",
                             "sam_query1": "floor",
                             "sam_query2": "toilet seat"
                         }
@@ -123,9 +152,12 @@
                     "name": "bathroom_grab_bars",
                     "prompt": "Are there grab bars near the toilet?  Answer with yes or no.",
                     "repeat": true,
-                    "speech": "Aim the phone towards the toilet.",
+                    "speech": "It is important to have grab bars near the toilet to assist in getting on and off.",
+                    "helper": "Aim the phone towards the toilet.",
                     "answer": "yes",
-                    "output": "It is important to have grab bars near the toilet to assist in getting on and off."
+                    "output": "",
+                    "isChecked": true,
+                    "checkListString": "Toilet grab bars"
                 }
             ]
         },
@@ -133,9 +165,12 @@
             "name": "bathroom_lit_pathway",
             "prompt": "Is there lit pathway to the bathroom?  Answer with yes or no.",
             "repeat": true,
-            "speech": "Walk from the bedroom to bathroom.",
+            "speech": "Walk from the bedroom to the bathroom. It is important to have a lit route from the bedroom to the bathroom.",
+            "helper": "Walk from the bedroom to bathroom.",
             "answer": "yes",
-            "output": "It is important to have a lit route from the bedroom to the bathroom."
+            "output": "",
+            "isChecked": true,
+            "checkListString": "Lit path"
         }
     ]
 }
